@@ -1,8 +1,8 @@
 class OmniAiCli < Formula
   desc "One chat for Claude Code, Codex, Antigravity and OpenRouter with automatic routing"
   homepage "https://github.com/samuelrms/omni-ai-cli"
-  url "https://github.com/samuelrms/omni-ai-cli/archive/refs/tags/v1.26.1.tar.gz"
-  sha256 "aa4e81d121d632237e9e6ee2e36a121988b9d760806b3ecc347717011e643f5e"
+  url "https://github.com/samuelrms/omni-ai-cli/archive/refs/tags/v1.27.0.tar.gz"
+  sha256 "59ef87e015726efa75f40d86d3b16153d2d5fe42ab5c83b24c617b6a6f1ea72e"
   license "MIT"
 
   depends_on "python@3.12"
